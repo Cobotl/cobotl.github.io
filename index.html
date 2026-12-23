@@ -42,14 +42,17 @@
 </head>
 <body>
     <header>
-        <img src="Images/logos/aerocoboltbeta.png" alt="COBOLT Logo" style="height: 36px; margin-left: 8px; float: left;">
-        <nav style="float: left;">
-            <a href="#" onclick="showSection('games')">Games</a>
-            <a href="#" onclick="showSection('upload')">Upload</a>
-            <a href="#" onclick="showSection('posts')">Posts</a>
-            <a href="#" onclick="signOut()">Sign Out</a>
-        <!-- Made the divs so we can move the icons, else would break shit -->
-        </nav>
+        <div class="nav_content">
+            <div class="nav_content_group">
+                <img src="Images/logos/aerocoboltbeta.png" alt="COBOLT Logo" style="height: 36px; margin-left: 8px;">
+                <div>
+                    <a href="#" onclick="showSection('games')">Games</a>
+                    <a href="#" onclick="showSection('upload')">Upload</a>
+                    <a href="#" onclick="showSection('posts')">Posts</a>
+                    <a href="#" onclick="signOut()">Sign Out</a>
+                </div>
+            </div>
+        </div>
     </header>
     <div class="container">
         <div id="auth-section">
